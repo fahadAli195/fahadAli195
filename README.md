@@ -1,95 +1,117 @@
 <div align="center">
 
-# Fahad
+# FAHAD ALI
 
-### Building elegant web & mobile experiences
-
-I craft clean, thoughtful digital products — where clear design,
-reliable engineering, and a simple user experience meet.
+**Connected web and mobile systems for marketplace operations — from Flutter client to React administration.**
 
 <br>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-ali-bb861440a)
 
 </div>
 
 ---
 
-## About
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I'm a developer focused on building modern web and mobile applications.
-I enjoy turning ideas into polished interfaces, structuring products
-carefully, and refining the small details that make software feel effortless.
-
-My work brings together frontend development, mobile development,
-and Firebase-powered services — with an emphasis on clarity,
-consistency, and maintainable code.
-
-## What I Build
-
-| Area | Focus |
-| --- | --- |
-| **Web Applications** | Responsive, component-driven interfaces with React |
-| **Mobile Applications** | Cross-platform experiences with Flutter & Dart |
-| **Dashboards** | Clear, data-focused tools for managing users and operations |
-| **Connected Products** | Authentication, databases, storage, and location-aware features with Firebase |
-
-## Tech Stack
+### Core Engineering & Stack
 
 **Languages**
+- JavaScript
+- Dart
+- HTML · CSS · YAML
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+**Frameworks**
+- React · Vite · React Router
+- Flutter
+- Tailwind CSS
 
-**Frameworks & Tools**
+**Infrastructure**
+- Firebase Auth · Firestore · Storage
+- Google Maps Platform
+- Git · GitHub Actions · ESLint
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-## Featured Project
+### Systems & Security Focus
 
-### [Admin Dashboard](https://github.com/fahadAli195/admin-dashboard)
+**Architecture**
+- Client and administration as one connected system
+- Component boundaries over monolithic screens
+- Data models designed around operational workflows
 
-A modern administration interface for managing users, sellers, offers,
-feedback, and ratings — built with a protected, component-driven structure.
+**Security**
+- Authenticated, role-aware access paths
+- Semgrep scanning on push and pull request
+- SARIF reporting through GitHub Code Scanning
 
-**Built with:** React · Vite · Tailwind CSS · React Router · Firebase
+**Domains**
+- Marketplace operations
+- Seller and inventory management
+- Location-aware mobile commerce
 
-## How I Work
+</td>
+</tr>
+</table>
 
-- **Clarity first** — interfaces should explain themselves.
-- **Craft in the details** — spacing, hierarchy, and consistency matter.
-- **Structure with intent** — clean architecture makes products easier to grow.
-- **Always refining** — every project is a chance to build better than the last.
+---
 
-## Currently
+### Flagship Projects
 
-- Refining modern React dashboard experiences
-- Building cross-platform mobile applications with Flutter
-- Exploring better ways to connect design, data, and everyday workflows
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## Connect
+#### [Admin Dashboard](https://github.com/fahadAli195/admin-dashboard)
 
-I'm open to collaborating on thoughtful web and mobile products.
+Operational control plane for users, sellers, offers, feedback, and ratings.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-ali-bb861440a)
-[![GitHub](https://img.shields.io/badge/GitHub-fahadAli195-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fahadAli195)
+`React` `Vite` `Tailwind CSS` `Firebase`
+
+</td>
+<td width="33%" valign="top">
+
+#### Fruit Carriage
+
+Location-aware mobile marketplace connecting customers with nearby sellers and inventory.
+
+`Flutter` `Dart` `Firestore` `Google Maps`
+
+<sub>Private repository</sub>
+
+</td>
+<td width="33%" valign="top">
+
+#### [GitHub Practice Assignment](https://github.com/fahadAli195/github-practice-assignment)
+
+Foundational repository workflow: version control, public collaboration, and change history.
+
+`Git` `GitHub` `Markdown`
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fahadAli195&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=fahadAli195&show_icons=true&theme=transparent&hide_border=true&title_color=111111&text_color=333333&icon_color=111111" />
+  <img height="150" alt="Fahad Ali GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=fahadAli195&show_icons=true&theme=transparent&hide_border=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=fahadAli195&theme=dark&hide_border=true&background=00000000" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=fahadAli195&theme=default&hide_border=true&background=00000000" />
+  <img height="150" alt="Fahad Ali GitHub contribution streak" src="https://streak-stats.demolab.com?user=fahadAli195&hide_border=true" />
+</picture>
+
 <br>
 
-<sub><i>Simple on the surface. Thoughtful underneath.</i></sub>
+<sub>Simple on the surface. Thoughtful underneath.</sub>
 
 </div>
