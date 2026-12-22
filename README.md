@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/crystal-banner.svg" alt="Fahad — Building elegant web and mobile experiences" width="100%"/>
+# Fahad
 
-<br><br>
+### Building elegant web & mobile experiences
 
 I craft clean, thoughtful digital products — where clear design,
 reliable engineering, and a simple user experience meet.
