@@ -82,7 +82,9 @@ feedback, and ratings — built with a protected, component-driven structure.
 ## Connect
 
 I'm open to collaborating on thoughtful web and mobile products.
-You can reach me here on GitHub.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-ali-bb861440a)
+[![GitHub](https://img.shields.io/badge/GitHub-fahadAli195-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fahadAli195)
 
 <div align="center">
 
