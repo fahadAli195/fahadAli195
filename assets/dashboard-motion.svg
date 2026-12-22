@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#581c87"/></linearGradient></defs>
+<rect width="600" height="180" rx="18" fill="url(#g)"/>
+<rect x="92" y="28" width="416" height="124" rx="16" fill="#f8fafc"/>
+<circle cx="118" cy="48" r="6" fill="#fb7185"/><circle cx="140" cy="48" r="6" fill="#facc15"/><circle cx="162" cy="48" r="6" fill="#34d399"/>
+<rect x="112" y="68" width="92" height="62" rx="10" fill="#dbeafe"/><rect x="218" y="68" width="126" height="62" rx="10" fill="#ede9fe"/><rect x="358" y="68" width="126" height="62" rx="10" fill="#dcfce7"/>
+<g><rect x="132" y="102" width="14" height="18" rx="4" fill="#38bdf8"><animate attributeName="height" values="18;34;18" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="102;86;102" dur="3s" repeatCount="indefinite"/></rect><rect x="154" y="92" width="14" height="28" rx="4" fill="#818cf8"><animate attributeName="height" values="28;14;28" dur="3.4s" repeatCount="indefinite"/><animate attributeName="y" values="92;106;92" dur="3.4s" repeatCount="indefinite"/></rect><rect x="176" y="108" width="14" height="12" rx="4" fill="#f472b6"><animate attributeName="height" values="12;30;12" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="108;90;108" dur="2.8s" repeatCount="indefinite"/></rect></g>
+<path id="chart" d="M232 116 L262 94 L288 104 L316 78" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"><animate attributeName="stroke-dashoffset" values="30;0" dur="2.4s" repeatCount="indefinite"/></path>
+<circle r="7" fill="#f59e0b" stroke="#fff" stroke-width="3"><animateMotion dur="4s" repeatCount="indefinite" path="M232 116 L262 94 L288 104 L316 78 L288 104 L262 94 L232 116"/></circle>
+<g><circle cx="392" cy="92" r="13" fill="#22c55e"><animate attributeName="r" values="11;16;11" dur="3s" repeatCount="indefinite"/></circle><rect x="416" y="82" width="48" height="9" rx="4" fill="#86efac"/><rect x="416" y="99" width="34" height="9" rx="4" fill="#bbf7d0"><animate attributeName="width" values="34;52;34" dur="3.6s" repeatCount="indefinite"/></rect></g>
+</svg>
