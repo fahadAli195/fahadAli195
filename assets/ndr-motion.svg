@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#082f49"/><stop offset=".55" stop-color="#581c87"/><stop offset="1" stop-color="#831843"/></linearGradient></defs>
+<rect width="600" height="180" rx="18" fill="url(#g)"/>
+<path d="M92 52 C190 52 220 90 292 90" fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 14"><animate attributeName="stroke-dashoffset" values="51;0" dur="2.6s" repeatCount="indefinite"/></path>
+<path d="M92 128 C190 128 220 90 292 90" fill="none" stroke="#f0abfc" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 14"><animate attributeName="stroke-dashoffset" values="51;0" dur="3s" repeatCount="indefinite"/></path>
+<path d="M372 90 C430 90 452 62 508 62 M372 90 C430 90 452 118 508 118" fill="none" stroke="#fde68a" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 14"><animate attributeName="stroke-dashoffset" values="51;0" dur="2.8s" repeatCount="indefinite"/></path>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" repeatCount="indefinite"/><rect x="42" y="34" width="100" height="36" rx="18" fill="#0891b2"/><text x="92" y="57" fill="#fff">Zeek</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="4.2s" repeatCount="indefinite"/><rect x="32" y="110" width="120" height="36" rx="18" fill="#db2777"/><text x="92" y="133" fill="#fff">Suricata</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4s" repeatCount="indefinite"/><rect x="448" y="44" width="120" height="36" rx="18" fill="#d97706"/><text x="508" y="67" fill="#fff">Wazuh SIEM</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="3.6s" repeatCount="indefinite"/><rect x="458" y="100" width="100" height="36" rx="18" fill="#059669"/><text x="508" y="123" fill="#fff">Alerts</text></g></g>
+<circle cx="332" cy="90" r="42" fill="#0f172a" stroke="#e0f2fe" stroke-opacity=".7"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 332 90" to="360 332 90" dur="8s" repeatCount="indefinite"/><circle cx="332" cy="52" r="8" fill="#22d3ee"/><circle cx="365" cy="109" r="7" fill="#fb7185"/><circle cx="299" cy="109" r="7" fill="#facc15"/></g>
+<path d="M332 62 L352 70 V92 C352 108 343 118 332 124 C321 118 312 108 312 92 V70Z" fill="#0f766e" stroke="#99f6e4" stroke-width="3"/>
+<circle r="7" fill="#fff" stroke="#f43f5e" stroke-width="4"><animateMotion dur="4.5s" repeatCount="indefinite" path="M92 52 C190 52 220 90 332 90 C430 90 452 62 508 62"/></circle>
+</svg>
